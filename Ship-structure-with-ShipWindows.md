@@ -31,3 +31,6 @@ The DecapitatedShip GameObject acts as a container for six primary ship parts:
 | Left Wall  | `SideLeft`  |
 | Right Wall | `SideRight` |
 | Back Wall  | `SideBack`  |
+
+
+![grafik](https://github.com/user-attachments/assets/646c7761-1b46-43fc-b7e3-ef87aaa1109d)

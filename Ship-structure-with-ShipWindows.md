@@ -2,6 +2,7 @@
 
 ### Overview
 The ship model is located at the following path in the scene hierarchy:
+
 `Environment/HangarShip/ShipInside/DecapitatedShip`
 
 

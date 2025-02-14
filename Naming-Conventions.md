@@ -33,7 +33,7 @@ Follow the existing pattern when doing so.
 ### **Example Custom Window Types**
 | Custom Part  | Example |
 |----------------|---------------------|
-| Upper Left Wall | `UpperSideLeft`     |
-| Second Floor | `SecondStoryFloor`    |
+| Upper Left Wall | `SideUpperLeft`     |
+| Second Floor | `FloorSecondStory`    |
 
 Before thinking of new types, check the respected wiki to avoid conflicts!
